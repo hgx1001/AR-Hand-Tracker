@@ -38,7 +38,6 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.18028378, g: 0.22571412, b: 0.30692285, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -1390,6 +1389,8 @@ MonoBehaviour:
   - {fileID: 297876275}
   - {fileID: 951960842}
   - {fileID: 521793279}
+  arRaycastManager: {fileID: 0}
+  mainCamera: {fileID: 0}
 --- !u!1 &1121790822 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7122998149913795416, guid: c5718abb85ffb3840bf0e4c4cfc279b7, type: 3}

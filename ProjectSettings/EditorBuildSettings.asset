@@ -5,4 +5,7 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes: []
-  m_configObjects: {}
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 3ff86c0bcfc769c4f9088a47dbaecb0e, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: b68ffe5748760ee4f8fdc9d1b638cb58, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 904f27259ba142746a33b9ceb3e33530, type: 2}
