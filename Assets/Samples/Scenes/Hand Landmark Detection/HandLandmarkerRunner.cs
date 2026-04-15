@@ -130,7 +130,7 @@ namespace Mediapipe.Unity.Sample.HandLandmarkDetection
                 LandmarkResultReceiver.Instance.ReceiveLandmarkResult(result);
             }
 
-            _handLandmarkerResultAnnotationController.DrawLater(result);
+           // _handLandmarkerResultAnnotationController.DrawLater(result);
         }
 
 
